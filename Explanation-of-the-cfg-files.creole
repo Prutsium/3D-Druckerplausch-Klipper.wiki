@@ -2,8 +2,7 @@ As you see we have splitted the printer.cfg into multiple files as this makes it
 
 This is done with the [include xxxx] function of Klipper and thus you dont need to copy paste whole config blocks but just upload the file and add the file [include] to your own printer.cfg.
 
-The printer.cfg goes in the main directory that you see within Fluidd / Mainsail. The other files have to go into cfg directory (you can create directories in Fluidd / Mainsail so it would look like this:
-
+The printer.cfg goes in the main directory that you see within Fluidd / Mainsail. The other files have to go into cfg directory (you can create directories in Fluidd / Mainsail.
 
 In the printer.cfg we have here you see for example 2 extruder setups:
 - orbiter_extruder.cfg
