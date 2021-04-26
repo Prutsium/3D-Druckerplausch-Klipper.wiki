@@ -3,6 +3,7 @@ CAUTION! YOU CAN BREAK YOUR PRINTER WHEN FOLLOWING THIS TUTORIAL OR DOING ANYTHI
 Thanks to Chris Warkocki for his [tutorial](https://www.patreon.com/posts/stock-prusa-mk3s-48015680), which we use as a reference.
 
 We will set up things a bit simpler - by only using a Raspberry Pi, which you need anyway for using Klipper.
+
 If you want to program the Einsy Board using an USBasp, just visit Chris' page, mentioned above.
 
 # What's the problem?
