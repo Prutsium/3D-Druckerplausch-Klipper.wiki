@@ -1,3 +1,5 @@
+CAUTION! YOU CAN BREAK YOUR PRINTER WHEN FOLLOWING THIS TUTORIAL OR DOING ANYTHING WRONG!! This tutorial is for information only and we accept no liability.
+
 Thanks to Chris Warkocki for his [tutorial](https://www.patreon.com/posts/stock-prusa-mk3s-48015680), which we use as a reference.
 
 We will set up things a bit simpler - by only using a Raspberry Pi, which you need anyway for using Klipper.
@@ -48,3 +50,23 @@ For correct wiring, we use a modified version of [this](https://github.com/Prusa
 | 4 | Centre Right | GPIO #23 | MOSI |
 | 5 | Lower Left | GPIO #12 | Reset |
 | 6 | Lower Right | GND | GND |
+
+Triple-check the wiring. You can break your printer here. Be careful!
+
+## Flashing
+
+If you are sure about the wiring, power up your Raspberry. NOT your Prusa printer!
+
+Backup the current firmware: `sudo avrdude -p m32u2 -F -c rpi_1 -U flash:r:firmware_backup.hex:i -U eeprom:r:eeprom.hex:i -U lfuse:r:lowfuse:h -U hfuse:r:highfuse:h -U efuse:r:exfuse:h -U lock:r:lockfuse:h`
+
+Set the fuse: `avrdude -p m32u2 -F -c rpi_1 -U hfuse:w:0xD1:m`
+
+Download the new firmware: `wget https://raw.githubusercontent.com/PrusaOwners/mk3-32u2-firmware/master/hex_files/DFU-hoodserial-combined-PrusaMK3-32u2.hex`
+
+Flash the new firmware: `avrdude -p m32u2 -F -c rpi_1 -U flash:w:DFU-hoodserial-combined-PrusaMK3-32u2.hex -U lfuse:w:0xFF:m -U hfuse:w:0xD9:m -U efuse:w:0xF4:m`
+
+(If you get verify or fuse errors on executing the last one, try power cycling your Raspberry, and try again with setting the fuse. Don't overwrite your backup.)
+
+## Tada
+
+Congratulations! The USB connection of your Prusa printer can now handle a higher Baud.
