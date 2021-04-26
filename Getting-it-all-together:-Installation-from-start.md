@@ -23,3 +23,4 @@ After these steps com back to this guide.
 - Create firmware (makeconfig)
 - Adding CFG files
 - Optional use Octo
+- Resonance testing with ADXL345
