@@ -21,8 +21,6 @@ Reboot the Raspberry and edit the `/etc/avrdude.conf`, for further reference see
 
 E.g. use `sudo nano /etc/avrdude.conf` and look for a section containing `linuxgpio`. Edit the lines as following:
 ```
-# Linux GPIO configuration for avrdude.
-# Change the lines below to the GPIO pins connected to the AVR.
 programmer
   id    = "pi_1";
   desc  = "Use the Linux sysfs interface to bitbang GPIO lines";
