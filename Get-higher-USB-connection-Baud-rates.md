@@ -40,18 +40,11 @@ Now shutdown your raspberry pi and remove power from both - Raspberry and Prusa 
 
 For correct wiring, we use a modified version of [this](https://github.com/PrusaOwners/mk3-32u2-firmware) tutorial. Please take a look at the pictures for further reference as well as the Raspberry [GPIO](https://www.raspberrypi.org/documentation/usage/gpio/) documentation.
 
-| Einsy PIN | Einsy Location | Raspberry PIN |
-| 1 | Upper Left |  |
-| 2 | Upper Right |  |
-| 3 | Centre Left |  |
-| 4 | Centre Right |  |
-| 5 | Lower Left |  |
-| 6 | Lower Right |  |
-
-# Conclusion
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Einsy PIN | Einsy Location | Raspberry PIN | Description |
+| ------------- |:-------------:| -----:| -----:|
+| 1 | Upper Left | GPIO #18 | MISO |
+| 2 | Upper Right | 5V | VCC |
+| 3 | Centre Left | GPIO #24 | SCK |
+| 4 | Centre Right | GPIO #23 | MOSI |
+| 5 | Lower Left | GPIO #12 | Reset |
+| 6 | Lower Right | GND | GND |
