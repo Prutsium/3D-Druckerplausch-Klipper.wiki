@@ -8,15 +8,14 @@ In the printer.cfg we have here you see for example 2 extruder setups:
 - orbiter_extruder.cfg
 - stock_extruder.cfg
 And in the printer cfg you see the following:
-#####################################################################
-#   Included CFG's
-#####################################################################
-[include sheetmanager.cfg]
-[include resonance_tester.cfg]
-[include orbiter_extruder.cfg]
-#[include stock_extruder.cfg]
-[include macros.cfg]
-[include pi_mcu.cfg]
+
+* # [include sheetmanager.cfg]
+* # [include resonance_tester.cfg]
+* # [include orbiter_extruder.cfg]
+* # #[include stock_extruder.cfg]
+* # [include macros.cfg]
+* # [include pi_mcu.cfg]
+
 
 So right now the config is based on an Orbiter Extruder but if you want to have the stock extruder the just put a # in front of the orbiter_extruder.cfg and remove the # from stock_extruder.cfg.
 
