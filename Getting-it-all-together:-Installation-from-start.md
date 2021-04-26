@@ -17,8 +17,8 @@ After these steps com back to this guide.
 
  
 *- M32U upgrade link with Pi
-- Downloading the required config files
 *- Install Klipper direct as Image info (Fluiddpi / MainsailOs)
+- Downloading the required config files
 - Install Klipper on existing Pi (KIAUH)
 - Create firmware (makeconfig)
 - Adding CFG files
