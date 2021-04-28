@@ -32,4 +32,12 @@ Restart Raspberry
 
 `PID_CALIBRATE HEATER=heater_bed TARGET=70`
 
+## Z Offset
+`How to work with Z_Offset and set manual to right number
+`Tram_Z before first time level
+`How to set live offset
+
+## Slicer
+`Sample config files
+`Preferred Slicer
 
