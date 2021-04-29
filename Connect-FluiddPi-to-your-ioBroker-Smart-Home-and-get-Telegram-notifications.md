@@ -6,7 +6,7 @@ Tutorials for installing ioBroker on a Raspberry Pi (NOT your FluiddPi!), Docker
 
 Installing Telegram adapter is described [here](https://github.com/iobroker-community-adapters/ioBroker.telegram).
 
-## Get the printer status into your ioBroker
+## Get the printer state into your ioBroker
 
 Create a new Blockly script under Scripts.
 
