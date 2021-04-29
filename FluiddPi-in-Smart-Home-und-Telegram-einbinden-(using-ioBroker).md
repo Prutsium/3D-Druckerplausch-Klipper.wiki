@@ -16,3 +16,6 @@ It should now look like this:
 
 ![Blockly](https://raw.githubusercontent.com/Prutsium/3D-Druckerplausch-Prusa-MK3-Klipper/main/doc/iobroker_blockly.png)
 
+You should now change `FLUIDDPI-IP` to the IP of your FluiddPi. Also, the recipient of Telegram notifications has to be set - and you can change the notification message, too.
+
+As you can see in the script, a state of a smart plug is set to Off 5 minutes after the print is finished. (On is set to `False`) Therefore the Hotend cools down until the printer can shut down safely.
