@@ -8,7 +8,18 @@ Klipper has its own [guide](https://www.klipper3d.org/Measuring_Resonances.html)
 
 You will need a soldering iron, wire as well as crimping tools or corresponding wires that can be plugged into the GPIOs of the raspberry and the ADXL345.
 
+We recommend to not connect the ADXL345 until the software configuration is completed.
+
 ![Source: https://www.klipper3d.org/Measuring_Resonances.html](https://www.klipper3d.org/img/adxl345-fritzing.png)
+
+| ADXL345 | Raspberry Pin/GPIO | Pin Name |
+| ------------- |:-------------:| -----:|
+| 3V3 / VCC | 01 / 3.3v | DC power |
+| GND | 06 / GND | Ground |
+| CS | 24 / GPIO08 | SPI0_CE0_N |
+| SDO | 21 / GPIO09 | SPI0_MISO |
+| SDA | 19 / GPIO10 | SPI0_MOSI |
+| SCL | 23 / GPIO11 | SPI0_SCLK |
 
 Source: [Klipper](https://www.klipper3d.org/Measuring_Resonances.html)
 
