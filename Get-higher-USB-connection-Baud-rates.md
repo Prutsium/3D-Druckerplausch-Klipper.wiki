@@ -34,6 +34,8 @@ programmer
 ;
 ```
 
+(Don't forget to uncomment the mentioned lines)
+
 With this change, you created a `pi_1` programmer, to be used when programming the USB interface of the Einsy Board.
 
 Now shutdown your raspberry pi and remove power from both - Raspberry and Prusa printer.
