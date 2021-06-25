@@ -17,7 +17,7 @@ To make it usable at higher printing speeds, an other firmware has to be flashed
 
 Install a debian-based Linux onto your Raspberry Pi - it doesn't matter, if Ubuntu or Raspbian. The octopi Image works as well.
 
-Open a SSH connection to your Raspberry and trigger a `sudo apt update` and `sudo apt upgrade -y` to get the most current packages. Afterwards install the required packages: `sudo apt install avrdude avr-gcc make -y` (See following [manual](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/installation))
+Open a SSH connection to your Raspberry and trigger a `sudo apt update` and `sudo apt upgrade -y` to get the most current packages. Afterwards install the required packages: `sudo apt install avrdude gcc-avr make -y` (See following [manual](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/installation))
 
 Reboot the Raspberry and edit the `/etc/avrdude.conf`, for further reference see this [manual](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/configuration).
 
