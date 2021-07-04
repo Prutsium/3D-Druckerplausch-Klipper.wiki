@@ -61,11 +61,11 @@ If you are sure about the wiring, power up your Raspberry. NOT your Prusa printe
 
 Backup the current firmware: `sudo avrdude -p m32u2 -F -c pi_1 -U flash:r:firmware_backup.hex:i -U eeprom:r:eeprom.hex:i -U lfuse:r:lowfuse:h -U hfuse:r:highfuse:h -U efuse:r:exfuse:h -U lock:r:lockfuse:h`
 
-Set the fuse: `avrdude -p m32u2 -F -c pi_1 -U hfuse:w:0xD1:m`
+Set the fuse: `sudo avrdude -p m32u2 -F -c pi_1 -U hfuse:w:0xD1:m`
 
 Download the new firmware: `wget https://raw.githubusercontent.com/PrusaOwners/mk3-32u2-firmware/master/hex_files/DFU-hoodserial-combined-PrusaMK3-32u2.hex`
 
-Flash the new firmware: `avrdude -p m32u2 -F -c pi_1 -U flash:w:DFU-hoodserial-combined-PrusaMK3-32u2.hex -U lfuse:w:0xFF:m -U hfuse:w:0xD9:m -U efuse:w:0xF4:m`
+Flash the new firmware: `sudo avrdude -p m32u2 -F -c pi_1 -U flash:w:DFU-hoodserial-combined-PrusaMK3-32u2.hex -U lfuse:w:0xFF:m -U hfuse:w:0xD9:m -U efuse:w:0xF4:m`
 
 (If you get verify or fuse errors on executing the last one, try power cycling your Raspberry, and try again with setting the fuse. Don't overwrite your backup.)
 
