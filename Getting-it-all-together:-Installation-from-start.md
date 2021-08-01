@@ -10,7 +10,7 @@ We wont go trough the step by step of both of them as the makers made a very goo
 - Fluiddpi: https://github.com/cadriel/FluiddPI
 - MainsailOs: https://docs.mainsail.xyz/setup/mainsail-os
 
-If you have installed this image and you see the SSH terminal you would be ready for the next step by following the next guide: Upgrading the M32U USB chip in your Prusa Mainboard (This must be done as it otherwise cant handle the higher (required) communication speed. The guide can be found at this link [https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Get-higher-USB-connection-Baud-rates](here)
+If you have installed this image and you see the SSH terminal you would be ready for the next step by following the next guide: Upgrading the M32U USB chip in your Prusa Mainboard (This must be done as it otherwise cant handle the higher (required) communication speed. The guide can be found at this link [here](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Get-higher-USB-connection-Baud-rates)
 
 After these steps com back to this guide.
 
