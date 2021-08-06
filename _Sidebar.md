@@ -1,7 +1,7 @@
 ***
 ![English](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)
 
-## 👨‍🏫 Setup
+## 🎡 Setup
 
 * **[🏡 Home](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki)**
 * **[⚙️ Quick start](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Getting-it-all-together:-Installation-from-start)**
@@ -20,7 +20,7 @@
 ***
 ![Deutsch](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png)
 
-## 👨‍🏫 Setup
+## 🎡 Einrichtung
 
 * **[🏡 Startseite](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki)**
 * 💬 Sorry, noch nicht weiter übersetzt. Freiwillige vor!
