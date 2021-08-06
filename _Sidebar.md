@@ -1,5 +1,5 @@
 ***
-![English](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)
+![English](https://github.com/hampusborgos/country-flags/blob/main/png100px/gb-nir.png)
 
 ## 🎡 Setup
 
