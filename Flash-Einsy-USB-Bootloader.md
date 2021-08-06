@@ -15,7 +15,7 @@ To make it usable at higher printing speeds, an other firmware has to be flashed
 
 ## Software
 
-Install a debian-based Linux onto your Raspberry Pi - it doesn't matter, if Ubuntu or Raspbian. The octopi Image works as well.
+Install a Debian-based Linux on your Raspberry Pi - for example FluiddPi, which is our recommendation for Klipper.
 
 Open a SSH connection to your Raspberry and trigger a `sudo apt update` and `sudo apt upgrade -y` to get the most current packages. Afterwards install the required packages: `sudo apt install avrdude gcc-avr make -y` (See following [manual](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/installation))
 
