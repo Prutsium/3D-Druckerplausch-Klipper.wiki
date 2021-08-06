@@ -23,3 +23,6 @@
 
 * **[🏡 Startseite](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki)**
 * 💬 Sorry, noch nicht weiter übersetzt. Freiwillige vor!
+
+## 🎇 Sonstiges
+* 💬 Sorry, noch nicht weiter übersetzt. Freiwillige vor!
