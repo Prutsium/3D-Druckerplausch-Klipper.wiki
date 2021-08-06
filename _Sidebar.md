@@ -22,6 +22,7 @@
 ## 🎡 Einrichtung
 
 * **[🏡 Startseite](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki)**
+* **[🔌 USB Bootloader flashen](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Einsy-USB-Bootloader-flashen)**
 * 💬 Sorry, noch nicht weiter übersetzt. Freiwillige vor!
 
 ## 🎇 Sonstiges
