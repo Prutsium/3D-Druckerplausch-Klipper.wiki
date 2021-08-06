@@ -9,13 +9,12 @@
 * **[🔌 USB Bootloader Flashing](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Get-higher-USB-connection-Baud-rates)**
 * **[🚀 Slicer settings](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Slicer-Settings-for-Klipper)**
 
-## Addons
+## 🎇 Addons
 
 * **[💬 ioBroker integration](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Connect-FluiddPi-to-your-ioBroker-Smart-Home-and-get-Telegram-notifications)**
 * **[📢 PINDA troubleshooting](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Klipper-&-Pinda-probe-issues)**
 * **[📊 Resonance compensation](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Measuring-resonances-with-ADXL345-accelerometer)**
 * **[⌨️ Sheet Manager Commands](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/sheetmanager.cfg-Commands)**
-
 * **[👪 Wiki ToDo list](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/ToDo)**
 
 ***
