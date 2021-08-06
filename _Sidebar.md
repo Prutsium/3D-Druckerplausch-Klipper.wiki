@@ -1,5 +1,5 @@
 ***
-![English](https://github.com/hampusborgos/country-flags/blob/main/png100px/gb-nir.png =50x)
+<img src="https://github.com/hampusborgos/country-flags/blob/main/png100px/gb-nir.png" width="80">
 
 ## 🎡 Setup
 
@@ -18,7 +18,7 @@
 * **[👪 Wiki ToDo list](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/ToDo)**
 
 ***
-![Deutsch](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png =50x)
+<img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png" width="80">
 
 ## 🎡 Einrichtung
 
