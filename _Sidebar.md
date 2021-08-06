@@ -1,3 +1,4 @@
+***
 ![English](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)
 
 ## 👨‍🏫 Setup
@@ -17,6 +18,7 @@
 
 * **[👪 Wiki ToDo list](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/ToDo)**
 
+***
 ![Deutsch](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png)
 
 ## 👨‍🏫 Setup
