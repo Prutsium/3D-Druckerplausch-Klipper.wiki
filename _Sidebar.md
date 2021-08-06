@@ -1,0 +1,25 @@
+#![English](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)
+
+## 👨‍🏫 Setup
+
+* **[🏡 Home](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki)**
+* **[⚙️ Quick start](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Getting-it-all-together:-Installation-from-start)**
+* **[🔧 configuration files](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Explanation-of-the-cfg-files)**
+* **[🔌 USB Bootloader Flashing](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Get-higher-USB-connection-Baud-rates)**
+* **[🚀 Slicer settings](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Slicer-Settings-for-Klipper)**
+
+## Addons
+
+* **[💬 ioBroker integration](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Connect-FluiddPi-to-your-ioBroker-Smart-Home-and-get-Telegram-notifications)**
+* **[📢 PINDA troubleshooting](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Klipper-&-Pinda-probe-issues)**
+* **[📊 Resonance compensation](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Measuring-resonances-with-ADXL345-accelerometer)**
+* **[⌨️ Sheet Manager Commands](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/sheetmanager.cfg-Commands)**
+
+* **[👪 Wiki ToDo list](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/ToDo)**
+
+#![Deutsch](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png)
+
+## 👨‍🏫 Setup
+
+* **[🏡 Startseite](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki)**
+* 💬 Sorry, noch nicht weiter übersetzt. Freiwillige vor!
