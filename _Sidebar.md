@@ -1,4 +1,3 @@
-***
 <img src="https://github.com/hampusborgos/country-flags/blob/main/png100px/gb-nir.png" width="80">
 
 ## 🎡 Setup
