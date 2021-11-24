@@ -4,8 +4,8 @@
 
 * **[🏡 Home](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki)**
 * **[⚙️ Quick start](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Getting-it-all-together:-Installation-from-start)**
-* **[🔧 Configuration files](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Explanation-of-the-cfg-files)**
 * **[🔌 USB Bootloader Flashing](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Flash-Einsy-USB-Bootloader)**
+* **[🔧 Configuration files](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Explanation-of-the-cfg-files)**
 * **[🚀 Slicer settings](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Slicer-Settings-for-Klipper)**
 
 ## 🎇 Addons
