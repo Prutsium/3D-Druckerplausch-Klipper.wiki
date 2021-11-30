@@ -22,6 +22,7 @@
 ## 🎡 Einrichtung
 
 * **[🏡 Startseite](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki)**
+* **[⚙️ Quick start (mit kiauh)](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Quick-start-(mit-kiauh))**
 * **[🔌 USB Bootloader flashen](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Einsy-USB-Bootloader-flashen)**
 * **[🔧 Erklärung der Config Files](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Erkl%C3%A4rung-der-config-files)**
 * 💬 Sorry, noch nicht weiter übersetzt. Freiwillige vor!
