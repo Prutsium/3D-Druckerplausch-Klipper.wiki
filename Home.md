@@ -6,4 +6,4 @@ Quick-start: Visit [this page](https://github.com/Prutsium/3D-Druckerplausch-Pru
 
 Grüße und Willkommen beim 3D-Druckerplausch-Klipper Wiki!
 
-Quick start (mit kiauh): [Hier](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Quick-start-(mit-kiauh))entlang
+Quick start (mit kiauh): [Hier](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Quick-start-(mit-kiauh)) entlang
