@@ -34,7 +34,7 @@ fall fluidd) installieren. Dazu einfach die einzelnen Punkte anwählen.
 [[https://github.com/Prutsium/3D-Druckerplausch-Klipper/blob/main/images/kiauh_install_menu.PNG|alt=kiauinstallmenu]]
 
 Bei der installation von klipper werden wir nach dem config Verzeichnis gefragt, dies lassen
-wir auf dem vorgeschlagenen Wert (/home/pi/klipper_config), drücken `Enter` und bestätigen die
+wir auf dem vorgeschlagenen Wert (`/home/pi/klipper_config`), drücken `Enter` und bestätigen die
 Frage `Set config directory to...` mit `Y`. Die nächste Frage zielt auf die Anzahl der klipper
 instanzen ab (anzahl der verwendeten Drucker) - wir wählen hier `1` und bestätigen mit `Y`.
 Danach wird klipper heruntergeladen und diverse benötigte Pakete nachinstalliert (Zeit um
