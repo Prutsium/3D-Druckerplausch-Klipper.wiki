@@ -29,3 +29,5 @@
 
 ## 🎇 Sonstiges
 * 💬 Sorry, noch nicht weiter übersetzt. Freiwillige vor!
+
+* **[Test](1_Flash_Einsy_USB_bootloader_en)
