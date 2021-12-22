@@ -3,10 +3,10 @@
 We are using a modular configuration - more information can be found [here](Explanation-of-the-cfg-files)
 
 You can download the configuration with the command `git clone https://github.com/Prutsium/3D-Druckerplausch-Klipper.git` from our repository.
-This is creating a folder called 3D-Druckerplausch-Klipper in the actual folder. Using `git pull` from within 3D-Druckerplausch-Klipper
+This is creating a folder called `3D-Druckerplausch-Klipper` in the actual folder. Using `git pull` from within `3D-Druckerplausch-Klipper`
 you will always get the latest version of our configuration.
 
-What we going to use as configuration for our printer lives within 3D-Druckerplausch-Klipper/Klipper_cfg/Prusa_Universal_Config_Revised/:
+What we going to use as configuration for our printer lives within `3D-Druckerplausch-Klipper/Klipper_cfg/Prusa_Universal_Config_Revised/`:
 
 ```bash pi@fluiddpi:~ $ ls -la 3D-Druckerplausch-Klipper/Klipper_cfg/Prusa_Universal_Config_Revised/
 total 676

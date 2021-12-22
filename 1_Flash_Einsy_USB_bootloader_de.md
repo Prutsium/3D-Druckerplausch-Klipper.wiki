@@ -6,7 +6,7 @@
 
 Danke an Chris Warkocki für sein [Tutorial](https://www.patreon.com/posts/stock-prusa-mk3s-48015680), welches wir als Grundlage für unsere eigene Umsetzung nutzten.
 
-Wir werden die Einrichtung etwas einfacher halten, hierfür brauchen wir nur ein Raspberry Pi (wird sowieso für klipper benötigt).
+Wir werden die Einrichtung etwas einfacher halten, hierfür brauchen wir nur einen Raspberry Pi (wird sowieso für klipper benötigt).
 
 Wenn Du das Einsy Board mit einem USBasp programmieren willst, verwende bitte das Tutorial von Chris.
 

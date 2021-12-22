@@ -3,10 +3,10 @@
 Unsere Konfigurationen sind modular aufgebaut - mehr Informationen dazu findest du [hier](Erkl%C3%A4rung-der-config-files)
 
 Die Konfiguration kannst du mittels `git clone https://github.com/Prutsium/3D-Druckerplausch-Klipper.git` aus unserem Repository herunterladen.
-Dies erstellt im aktuellen Verzeichnis ein Unterverzeichnis Namens 3D-Druckerplausch-Klipper. Mittels `git pull` im Verzeichnis 3D-Druckerplausch-Klipper
+Dies erstellt im aktuellen Verzeichnis ein Unterverzeichnis namens `3D-Druckerplausch-Klipper`. Mittels `git pull` im Verzeichnis `3D-Druckerplausch-Klipper`
 kann jederzeit die aktuellste Version unserer Konfiguration heruntergeladen werden.
 
-Der für uns interessante Inhalt befindet sich in 3D-Druckerplausch-Klipper/Klipper_cfg/Prusa_Universal_Config_Revised/:
+Der für uns interessante Inhalt befindet sich in `3D-Druckerplausch-Klipper/Klipper_cfg/Prusa_Universal_Config_Revised/`:
 
 ```bash pi@fluiddpi:~ $ ls -la 3D-Druckerplausch-Klipper/Klipper_cfg/Prusa_Universal_Config_Revised/
 total 676
