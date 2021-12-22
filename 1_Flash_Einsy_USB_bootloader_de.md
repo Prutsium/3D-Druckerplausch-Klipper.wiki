@@ -1,12 +1,12 @@
 # VORSICHT! VORSICHT! VORSICHT!
 ### DIESE ANLEITUNG KANN DEN DRUCKER BESCHÄDIGEN!
-# VORSICHT! VORSICHT! VORSICH!
+# VORSICHT! VORSICHT! VORSICHT!
 
 **Diese Anleitung dient nur zur Information - wir übernehmen keine Haftung für etwaige Schäden!**
 
 Danke an Chris Warkocki für sein [Tutorial](https://www.patreon.com/posts/stock-prusa-mk3s-48015680), welches wir als Grundlage für unsere eigene Umsetzung nutzten.
 
-Wir werden die Einrichtung etwas einfacher halten, hierfür wird nur ein Raspberry Pi benötigt (benötigen wir sowieso für klipper).
+Wir werden die Einrichtung etwas einfacher halten, hierfür brauchen wir nur ein Raspberry Pi (wird sowieso für klipper benötigt).
 
 Wenn Du das Einsy Board mit einem USBasp programmieren willst, verwende bitte das Tutorial von Chris.
 
@@ -18,9 +18,9 @@ Die serielle Verbindung des Prusa Einsy Boards ist im Auslieferungszustand zu la
 
 ## Software
 
-Installieree ein Debian-basierendes Linux auf deinem Raspberry Pi - beispielsweise FluiddPi - unsere Empfehlung für klipper.
+Installiere ein Debian-basierendes Linux auf deinem Raspberry Pi - beispielsweise FluiddPi - unsere Empfehlung für klipper.
 
-Öffne eine ssh-Verbindung zu deinem Raspberry und führen ein `sudo apt update` und `sudo apt upgrade -y` aus, um die aktuellsten Pakete zu erhalten. Danach installiere die benötigten Pakete: `sudo apt install avrdude gcc-avr make -y` (Siehe folgende [Anleitung](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/installation))
+Öffne eine ssh-Verbindung zu deinem Raspberry und führen ein `sudo apt update` und `sudo apt upgrade -y` aus, um die aktuellsten Pakete zu erhalten. Danach installiere die benötigten Pakete: `sudo apt install avrdude gcc-avr make git -y` (`git` wird für die weiteren Schritte benötigt, für den Rest siehe folgende [Anleitung](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/installation))
 
 Starte den Raspberry neu und editiere die `/etc/avrdude.conf`. Für weitere Informationen siehe [Anleitung](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/configuration).
 
@@ -39,9 +39,9 @@ programmer
 
 (Nicht vergessen, die betreffenden Zeilen auszukommentieren)
 
-Mit dieser Änderung habest du einen "pi_1" Programmer erstellt, der für die Programmierung der USB-Schnittstelle des Einsy Boards verwendet wird.
+Mit dieser Änderung hast du einen "pi_1" Programmer erstellt, der für die Programmierung der USB-Schnittstelle des Einsy Boards verwendet wird.
 
-Fahre nun den Raspberry Pi herunter (`sudo poweroff`) und trenne sowohl den Raspberry als auch den Prusa-Drucker vom Strom.
+Fahre nun den Raspberry Pi herunter (`sudo poweroff`) und trenne sowohl den Raspberry als auch den Prusa Drucker vom Strom.
 
 ## Hardware
 
@@ -60,7 +60,7 @@ Für die korrekte Verkabelung verwenden wir eine modifizierte Version von [diese
 
 ## Flashen
 
-Wenn du dir wirklich (!) sicher bist, alles richtig verkabelt zu haben, schalte den Raspberry Pi ein. **NICHT** den Prusa-Drucker!
+Wenn du dir wirklich (!) sicher bist, alles richtig verkabelt zu haben, schalte den Raspberry Pi ein. **NICHT** den Prusa Drucker!
 
 Sichern der aktuellen Firmware: `sudo avrdude -p m32u2 -F -c pi_1 -U flash:r:firmware_backup.hex:i -U eeprom:r:eeprom.hex:i -U lfuse:r:lowfuse:h -U hfuse:r:highfuse:h -U efuse:r:exfuse:h -U lock:r:lockfuse:h`
 
@@ -74,4 +74,4 @@ Flashen der neuen Firmware: `sudo avrdude -p m32u2 -F -c pi_1 -U flash:w:DFU-hoo
 
 ## Tada
 
-Glückwunsch! Der USB-Anschluss deines Prusa-Druckers verträgt nun eine höhere Baudrate.
+Glückwunsch! Der USB-Anschluss deines Prusa Druckers verträgt nun eine höhere Baudrate.

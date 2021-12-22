@@ -1,12 +1,12 @@
 # WARNING! WARNING! WARNING!
 ### FOLLOWING THIS TUTORIAL CAN SERIOUSLY HARM YOUR PRINTER!
-# WARNING! WARNING WARNING!
+# WARNING! WARNING! WARNING!
 
 **This tutorial is for information only - we accept no liability for any damage!!**
 
 Special thanks to Chris Warkocki for his [Tutorial](https://www.patreon.com/posts/stock-prusa-mk3s-48015680), which we use as a base for our tutorial.
 
-We will keep the setup a bit simpler by only using a Raspberry Pi (which will be needed for klipper anyway).
+We will keep the setup a bit simpler by only using a Raspberry Pi (which will be needed for klipper anyways).
 
 If you choose to flash your Einsy Board with an USBasp please follow the tutorial from Chris.
 
@@ -20,7 +20,7 @@ The serial connection of the Prusa Einsy Board with factory settings is too slow
 
 Install a debian-based linux system on your Raspberry Pi (our recommendation for klipper is FluiddPi).
 
-Open up a ssh connection to your Raspberry and run `sudo apt update` and `sudo apt upgrade -y` to update your packages to the latest versions. Next install the required packages using `sudo apt install avrdude gcc-avr make -y` (For more information see the [manual from adafruit - installation](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/installation))
+Open up a ssh connection to your Raspberry Pi and run `sudo apt update` and `sudo apt upgrade -y` to update your packages to the latest versions. Next install the required packages using `sudo apt install avrdude gcc-avr make git -y` (`git` will be used for the next steps, for more information see the [manual from adafruit - installation](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/installation))
 
 Restart your Raspberry. Then edit`/etc/avrdude.conf`. (For more information see the [manual from adafruit - configuration](https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/configuration))
 
@@ -41,7 +41,7 @@ programmer
 
 With this change you created a "pi_1" programmer which will be used to program the USB controller of the Einsi Board.
 
-Power down your Raspberry Pi now (`sudo poweroff`) and disconnect your Raspberry AND your printer from mains power!
+Power down your Raspberry Pi now (`sudo poweroff`) and disconnect your Raspberry Pi AND your printer from mains power!
 
 ## Hardware
 
