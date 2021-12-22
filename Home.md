@@ -1,9 +1,13 @@
-Welcome to the 3D-Druckerplausch-Klipper wiki!
+# Welcome to the 3D-Druckerplausch-Klipper wiki!
 
-Quick-start: Visit [this page](https://github.com/Prutsium/3D-Druckerplausch-Prusa-MK3-Klipper/wiki/Getting-it-all-together-Installation-from-start)
+Here you will find informations about the installation and setup from klipper and our
+used configurations. Follow the steps from the sidebar from top to bottom to get your
+Prusa printer up and running with klipper.
 
 ***
 
-Grüße und Willkommen beim 3D-Druckerplausch-Klipper Wiki!
+# Grüße und Willkommen beim 3D-Druckerplausch-Klipper Wiki!
 
-Quick start (mit kiauh): [Hier](https://github.com/Prutsium/3D-Druckerplausch-Klipper/wiki/Quick-start-(mit-kiauh)) entlang
+Hier findest du Informationen über die Installation und Konfiguration von klipper und
+die von uns verwendeten Konfigurationsdateien. Folge den Schritten aus der Sidebar von
+oben nach unten, um deinen Prusa Printer klipper ready zu machen.
