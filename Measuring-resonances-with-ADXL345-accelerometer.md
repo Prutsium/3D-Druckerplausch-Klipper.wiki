@@ -46,7 +46,7 @@ To enable Klipper to use the Raspberry GPIO ports and the SPI bus, you have to c
 - `sudo service klipper stop`
 - `sudo usermod -a -G tty pi` (Allow pi user to communicate over serial connection)
 - `make flash` (Your printer board will not be flashed - only a binary file is created for the resonances-purpose.
-- Take a look at your [printer.cfg](https://github.com/Prutsium/3D-Druckerplausch-Prusa-MK3-Klipper/blob/main/printer.cfg) and enable the line `[include cfg/pi_mcu.cfg]`
+- Take a look at your [printer.cfg](https://github.com/Prutsium/3D-Druckerplausch-Prusa-MK3-Klipper/blob/main/printer.cfg) and enable the line `[include Sensors/pi_adxl_mcu.cfg]`
 - `sudo service klipper start`
 
 So far for the software setup and configuration. Your pi is prepared.
